@@ -18,7 +18,7 @@
  
 ### 1. Cloner le dépôt
 ```bash
-git clone https://github.com/TON_USERNAME/cofinance-ci-api.git
+git clone https://github.com/Ariel-Aloukou/cofinance-ci-api.git
 cd cofinance-ci-api
 ```
  
@@ -62,12 +62,7 @@ python manage.py runserver
 python -m daphne -p 8001 config.asgi:application```
  
 ## Comptes de démonstration
-| Rôle            | Username          | Password      |
-|-----------------|-------------------|---------------|
-| Administrateur  | admin_cofinance   | Admin@2026    |
-| Agent terrain   | agent_kouassi     | Agent@2026    |
-| Client          | aya_kone          | Client@2026   |
- 
+voir seed db
 ## Accès aux interfaces
 | Interface          | URL                               |
 |--------------------|-----------------------------------|
@@ -83,9 +78,4 @@ python -m daphne -p 8001 config.asgi:application```
 4. Utiliser l'ID de conversation 1 dans les deux onglets
 5. Les messages apparaissent instantanément des deux côtés
  
-## Passer en production (PostgreSQL)
-Dans .env, ajouter :
-DB_NAME=cofinance_db
-DB_USER=postgres
-DB_PASSWORD=votre_mot_de_passe
-Dans settings.py, décommenter le bloc PostgreSQL.
+
